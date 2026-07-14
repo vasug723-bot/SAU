@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="South Asian University — An international university sponsored by the eight Member States of SAARC. Located in New Delhi, India." />
+<meta name="keywords" content="South Asian University, SAU, New Delhi, SAARC, university, masters, PhD, admissions" />
+<meta name="author" content="South Asian University" />
+<title>South Asian University — New Delhi | An International University by SAARC Nations</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- =================== LOADER =================== -->
+<div id="loader" data-testid="loader">
+  <div class="loader-inner">
+    <div class="loader-emblem">
+      <svg viewBox="0 0 60 60" width="60" height="60" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="30" cy="30" r="26" />
+        <path d="M30 6 L30 54 M6 30 L54 30 M12 12 L48 48 M48 12 L12 48" opacity="0.4"/>
+        <circle cx="30" cy="30" r="10" fill="currentColor" opacity="0.15"/>
+      </svg>
+    </div>
+    <span>South Asian University</span>
+    <div class="loader-ring"></div>
+  </div>
+</div>
+
+<!-- =================== ANNOUNCEMENT TICKER =================== -->
+<div id="ticker-bar" data-testid="ticker-bar">
+  <div class="ticker-label">📣 LIVE</div>
+  <div class="ticker-track">
+    <div class="ticker-content" id="tickerContent">
+      <span>Admissions Open 2025–26 — Masters &amp; PhD programs across all faculties</span>
+      <span>•</span>
+      <span>SAU-ET 2025 Entrance Test scheduled for May 18, 2025</span>
+      <span>•</span>
+      <span>International Conference on South Asian Studies — June 12–14, 2025</span>
+      <span>•</span>
+      <span>New library wing inaugurated at Maidan Garhi campus</span>
+      <span>•</span>
+      <span>Hostel accommodation available for all SAARC nationals</span>
+    </div>
+  </div>
+  <button id="tickerClose" class="ticker-close" data-testid="ticker-close" aria-label="Close ticker">×</button>
+</div>
+
+<!-- =================== HEADER =================== -->
+<header id="main-header" data-testid="main-header">
+  <div class="header-bg-grid"></div>
+  <div class="header-top">
+    <div class="header-top-inner">
+      <div class="ht-left">
+        <span class="ht-tag">🌏 SAARC</span>
+        <span class="ht-text">An international university sponsored by the eight Member States of SAARC</span>
+      </div>
+      <div class="ht-right">
+        <a href="#" class="ht-link">Webmail</a>
+        <span class="ht-dot">·</span>
+        <a href="#" class="ht-link">Moodle</a>
+        <span class="ht-dot">·</span>
+        <a href="#" class="ht-link">Library</a>
+        <span class="ht-dot">·</span>
+        <a href="#" class="ht-link">Tenders</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="header-content">
+    <div class="brand">
+      <div class="brand-emblem" data-testid="brand-emblem">
+        <svg viewBox="0 0 60 60" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="30" cy="30" r="26" />
+          <path d="M30 6 L30 54 M6 30 L54 30" opacity="0.35"/>
+          <path d="M12 12 L48 48 M48 12 L12 48" opacity="0.2"/>
+          <circle cx="30" cy="30" r="10" fill="currentColor" opacity="0.15"/>
+          <text x="30" y="35" text-anchor="middle" font-size="11" font-weight="800" fill="currentColor" stroke="none">SAU</text>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-eyebrow">Established 2010 · Maidan Garhi, New Delhi</span>
+        <h1 class="brand-name">South Asian University</h1>
+        <span class="brand-sub">दक्षिण एशियाई विश्वविद्यालय · An Inter-Governmental University</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="search-wrap" data-testid="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="globalSearch" placeholder="Search programs, faculty, events…" data-testid="global-search" />
+        <kbd>⌘K</kbd>
+      </div>
+      <button id="darkToggle" class="dark-toggle" aria-label="Toggle theme" data-testid="dark-toggle">
+        <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+      </button>
+      <button class="apply-btn" data-testid="apply-now-btn" onclick="scrollToSection('admissions')">
+        Apply Now
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="main-nav" data-testid="main-nav">
+    <div class="nav-inner">
+      <button class="nav-link active" data-section="home" data-testid="nav-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg>
+        Overview
+      </button>
+      <button class="nav-link" data-section="about" data-testid="nav-about">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        About SAU
+      </button>
+      <button class="nav-link" data-section="schools" data-testid="nav-schools">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        Faculties
+      </button>
+      <button class="nav-link" data-section="programs" data-testid="nav-programs">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+        Programs
+      </button>
+      <button class="nav-link" data-section="admissions" data-testid="nav-admissions">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/></svg>
+        Admissions
+        <span class="nav-badge">OPEN</span>
+      </button>
+      <button class="nav-link" data-section="faculty" data-testid="nav-faculty">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Faculty
+      </button>
+      <button class="nav-link" data-section="research" data-testid="nav-research">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        Research
+      </button>
+      <button class="nav-link" data-section="campus" data-testid="nav-campus">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9 12 2l9 7v11a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2Z"/></svg>
+        Campus Life
+      </button>
+      <button class="nav-link" data-section="news" data-testid="nav-news">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/></svg>
+        News &amp; Events
+      </button>
+      <button class="nav-link" data-section="contact" data-testid="nav-contact">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Contact
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- =================== MAIN =================== -->
+<main id="main-content">
+
+<!-- ============== HOME / HERO ============== -->
+<section id="home" class="page-section active" data-testid="section-home">
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-left">
+      <div class="hero-chips">
+        <span class="hero-chip"><span class="dot"></span> Inter-Governmental University</span>
+        <span class="hero-chip alt">Ranked among India’s leading research universities</span>
+      </div>
+      <h2 class="hero-title">
+        Where eight nations
+        <span class="ital">come together</span>
+        to learn, research &amp; reimagine South Asia.
+      </h2>
+      <p class="hero-lede">
+        Founded by SAARC, South Asian University is a premier inter-governmental
+        institution offering world-class postgraduate &amp; doctoral programs to students
+        from Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary" data-testid="hero-apply-btn" onclick="scrollToSection('admissions')">
+          Explore Admissions
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-secondary" data-testid="hero-tour-btn" onclick="showToast('Virtual tour launching soon!', 'info')">
+          Take a Virtual Tour
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="hs-item"><span class="hs-num" data-count="8">0</span><span class="hs-label">SAARC Member States</span></div>
+        <div class="hs-item"><span class="hs-num" data-count="2010">0</span><span class="hs-label">Established</span></div>
+        <div class="hs-item"><span class="hs-num" data-count="42">0</span><span class="hs-label">Programs Offered</span></div>
+        <div class="hs-item"><span class="hs-num" data-count="180">0</span><span class="hs-label">Faculty Members</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="emblem-card">
+        <div class="emblem-card-top">
+          <svg viewBox="0 0 60 60" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="30" cy="30" r="26" />
+            <path d="M30 6 L30 54 M6 30 L54 30" opacity="0.35"/>
+            <path d="M12 12 L48 48 M48 12 L12 48" opacity="0.2"/>
+            <circle cx="30" cy="30" r="10" fill="currentColor" opacity="0.15"/>
+          </svg>
+          <div class="emblem-meta">
+            <span class="em-title">Vice-Chancellor’s Office</span>
+            <span class="em-sub">Prof. K.K. Aggarwal</span>
+          </div>
+        </div>
+        <p class="emblem-quote">
+          “SAU is a living embodiment of South Asian solidarity — a unique experiment
+          in higher education that brings together the brightest minds of our region.”
+        </p>
+        <div class="emblem-bottom">
+          <span>📍 Maidan Garhi, South Delhi</span>
+          <span>🏛 100-acre campus</span>
+        </div>
+      </div>
+      <div class="floating-card fc-1">
+        <span class="fc-icon">📚</span>
+        <div>
+          <span class="fc-label">Library</span>
+          <span class="fc-val">85,000+ volumes</span>
+        </div>
+      </div>
+      <div class="floating-card fc-2">
+        <span class="fc-icon">🌐</span>
+        <div>
+          <span class="fc-label">International</span>
+          <span class="fc-val">100% scholarships</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick-pick tiles -->
+  <div class="qp-grid">
+    <a href="#" class="qp-card" data-testid="qp-admissions" onclick="event.preventDefault(); scrollToSection('admissions')">
+      <span class="qp-icon">📝</span>
+      <span class="qp-title">Apply for 2025–26</span>
+      <span class="qp-arrow">→</span>
+    </a>
+    <a href="#" class="qp-card" data-testid="qp-schools" onclick="event.preventDefault(); scrollToSection('schools')">
+      <span class="qp-icon">🏛</span>
+      <span class="qp-title">Browse Faculties</span>
+      <span class="qp-arrow">→</span>
+    </a>
+    <a href="#" class="qp-card" data-testid="qp-scholarship" onclick="event.preventDefault(); showToast('Scholarship details coming soon', 'info')">
+      <span class="qp-icon">🎓</span>
+      <span class="qp-title">SAARC Scholarships</span>
+      <span class="qp-arrow">→</span>
+    </a>
+    <a href="#" class="qp-card" data-testid="qp-campus" onclick="event.preventDefault(); scrollToSection('campus')">
+      <span class="qp-icon">🌳</span>
+      <span class="qp-title">Visit our Campus</span>
+      <span class="qp-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section id="about" class="page-section" data-testid="section-about">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">01 · About</span>
+      <h2 class="section-title">A university like no other in South Asia.</h2>
+    </div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="lead">
+        South Asian University (SAU) is an international university established
+        by the eight SAARC nations — <strong>Afghanistan, Bangladesh, Bhutan, India,
+        Maldives, Nepal, Pakistan and Sri Lanka</strong>. Inaugurated in 2010, SAU operates
+        under a unique inter-governmental agreement and is treated as an international
+        organisation on Indian soil.
+      </p>
+      <p>
+        The University offers postgraduate &amp; doctoral programs in disciplines that
+        matter most to the region — economics, computer science, international
+        relations, sociology, mathematics, biotechnology and legal studies. Degrees
+        awarded by SAU are recognised across all SAARC member states.
+      </p>
+      <p>
+        With a permanent 100-acre campus coming up at Maidan Garhi in South Delhi,
+        SAU is being built as a residential, research-led institution where students
+        and scholars from across the region live, study and collaborate together.
+      </p>
+
+      <div class="vm-row">
+        <div class="vm-card">
+          <span class="vm-title">🎯 Vision</span>
+          <p>To enhance learning in the South Asian community and to promote understanding amongst the peoples of South Asia.</p>
+        </div>
+        <div class="vm-card">
+          <span class="vm-title">🧭 Mission</span>
+          <p>To provide world-class educational facilities and professional faculty to capable students of the region.</p>
+        </div>
+        <div class="vm-card">
+          <span class="vm-title">⚖️ Values</span>
+          <p>Excellence, regional cooperation, diversity, inclusion, academic freedom and gender parity.</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="about-side">
+      <h3 class="side-title">At a glance</h3>
+      <div class="kv-row"><span>Type</span><strong>International / Inter-Governmental</strong></div>
+      <div class="kv-row"><span>Founded</span><strong>2010</strong></div>
+      <div class="kv-row"><span>Sponsor</span><strong>SAARC (8 nations)</strong></div>
+      <div class="kv-row"><span>Chancellor</span><strong>Foreign Minister of SAARC chair</strong></div>
+      <div class="kv-row"><span>Vice-Chancellor</span><strong>Prof. K.K. Aggarwal</strong></div>
+      <div class="kv-row"><span>Campus</span><strong>Maidan Garhi, New Delhi</strong></div>
+      <div class="kv-row"><span>Area</span><strong>~100 acres</strong></div>
+      <div class="kv-row"><span>Students</span><strong>≈1,200 PG + PhD</strong></div>
+      <div class="kv-row"><span>Languages</span><strong>English (instruction)</strong></div>
+      <div class="kv-row"><span>Accreditation</span><strong>Recognised across SAARC</strong></div>
+    </aside>
+  </div>
+
+  <!-- Timeline -->
+  <h3 class="block-title">Milestones along the way</h3>
+  <ol class="timeline">
+    <li>
+      <span class="t-year">2007</span>
+      <div class="t-body">
+        <strong>SAARC summit decision</strong>
+        <p>The 14th SAARC Summit in New Delhi formally approves the establishment of an inter-governmental university.</p>
+      </div>
+    </li>
+    <li>
+      <span class="t-year">2010</span>
+      <div class="t-body">
+        <strong>SAU is inaugurated</strong>
+        <p>SAU begins academic operations from an interim campus at Akbar Bhawan, Chanakyapuri, New Delhi.</p>
+      </div>
+    </li>
+    <li>
+      <span class="t-year">2012</span>
+      <div class="t-body">
+        <strong>First batch graduates</strong>
+        <p>Inaugural convocation: SAU awards its first set of master's degrees to students from across South Asia.</p>
+      </div>
+    </li>
+    <li>
+      <span class="t-year">2016</span>
+      <div class="t-body">
+        <strong>Headquarters Agreement</strong>
+        <p>Government of India signs a long-term headquarters agreement, paving the way for a permanent campus.</p>
+      </div>
+    </li>
+    <li>
+      <span class="t-year">2023</span>
+      <div class="t-body">
+        <strong>Shift to Maidan Garhi</strong>
+        <p>SAU begins transition to its purpose-built 100-acre campus in Maidan Garhi, South Delhi.</p>
+      </div>
+    </li>
+    <li>
+      <span class="t-year">2025</span>
+      <div class="t-body">
+        <strong>15 years of SAU</strong>
+        <p>The University celebrates 15 years of regional academic cooperation with expanded research output and global partnerships.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ============== SCHOOLS / FACULTIES ============== -->
+<section id="schools" class="page-section" data-testid="section-schools">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">02 · Faculties</span>
+      <h2 class="section-title">Seven faculties. One South Asia.</h2>
+    </div>
+    <div class="school-filter">
+      <button class="pill active" data-school-filter="all" data-testid="school-filter-all">All</button>
+      <button class="pill" data-school-filter="sci" data-testid="school-filter-sci">Sciences</button>
+      <button class="pill" data-school-filter="soc" data-testid="school-filter-soc">Social Sciences</button>
+      <button class="pill" data-school-filter="law" data-testid="school-filter-law">Law</button>
+    </div>
+  </div>
+
+  <div class="schools-grid" id="schoolsGrid">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- ============== PROGRAMS ============== -->
+<section id="programs" class="page-section" data-testid="section-programs">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">03 · Programs</span>
+      <h2 class="section-title">Programs that span the region’s biggest questions.</h2>
+    </div>
+    <div class="prog-search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="progSearch" placeholder="Search programs…" data-testid="prog-search-input" />
+    </div>
+  </div>
+
+  <div class="prog-tabs">
+    <button class="prog-tab active" data-prog-level="all" data-testid="prog-tab-all">All Levels</button>
+    <button class="prog-tab" data-prog-level="masters" data-testid="prog-tab-masters">Masters</button>
+    <button class="prog-tab" data-prog-level="mphil" data-testid="prog-tab-mphil">M.Phil</button>
+    <button class="prog-tab" data-prog-level="phd" data-testid="prog-tab-phd">PhD</button>
+    <button class="prog-tab" data-prog-level="diploma" data-testid="prog-tab-diploma">Diploma</button>
+  </div>
+
+  <div class="prog-table-wrap">
+    <table class="prog-table" data-testid="prog-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Program</th>
+          <th>Faculty</th>
+          <th>Level</th>
+          <th>Duration</th>
+          <th>Seats</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="progTbody">
+        <!-- populated by JS -->
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============== ADMISSIONS ============== -->
+<section id="admissions" class="page-section" data-testid="section-admissions">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">04 · Admissions</span>
+      <h2 class="section-title">Admissions 2025–26 are open.</h2>
+    </div>
+    <span class="status-badge accepting">● ACCEPTING APPLICATIONS</span>
+  </div>
+
+  <!-- Countdown -->
+  <div class="adm-countdown" data-testid="adm-countdown">
+    <div class="adm-cd-left">
+      <span class="adm-cd-eyebrow">⏰ Application closes in</span>
+      <div class="adm-cd-timer">
+        <div class="cd-block"><span id="admDays">00</span><span>Days</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block"><span id="admHours">00</span><span>Hours</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block"><span id="admMins">00</span><span>Mins</span></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-block"><span id="admSecs">00</span><span>Secs</span></div>
+      </div>
+    </div>
+    <div class="adm-cd-right">
+      <span class="adm-cd-note">SAU-ET 2025 · Entrance Test</span>
+      <strong class="adm-cd-date">May 18, 2025</strong>
+    </div>
+  </div>
+
+  <!-- Steps -->
+  <h3 class="block-title">How to apply — five simple steps</h3>
+  <div class="steps-grid">
+    <div class="step-card">
+      <span class="step-num">01</span>
+      <h4>Register Online</h4>
+      <p>Create your applicant account on the SAU admissions portal using a valid email ID and mobile number.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">02</span>
+      <h4>Choose Program</h4>
+      <p>Select up to two programs across SAU’s seven faculties. Read the eligibility criteria for each carefully.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">03</span>
+      <h4>Upload Documents</h4>
+      <p>Submit scanned copies of transcripts, ID proof, passport-size photograph and statement of purpose.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">04</span>
+      <h4>Pay Fee &amp; Submit</h4>
+      <p>Pay the application fee online. Application fee is reduced for SAARC nationals other than India.</p>
+    </div>
+    <div class="step-card">
+      <span class="step-num">05</span>
+      <h4>Appear for SAU-ET</h4>
+      <p>Sit for SAU-ET (Entrance Test) at one of the test centres across the eight SAARC countries.</p>
+    </div>
+  </div>
+
+  <!-- Fees + Eligibility -->
+  <div class="adm-split">
+    <div class="adm-card">
+      <h3>Eligibility</h3>
+      <ul class="adm-ul">
+        <li><strong>Masters:</strong> Bachelor’s degree (≥50% / 2.2 CGPA) from a recognised university.</li>
+        <li><strong>M.Phil / PhD:</strong> Master’s degree in a relevant discipline with ≥55%.</li>
+        <li>Open to nationals of all 8 SAARC countries.</li>
+        <li>Country-wise quotas apply to ensure fair regional representation.</li>
+        <li>Medium of instruction: English.</li>
+      </ul>
+    </div>
+    <div class="adm-card">
+      <h3>Fees &amp; Scholarships</h3>
+      <ul class="adm-ul">
+        <li>Tuition is heavily subsidised for SAARC nationals.</li>
+        <li>SAARC scholarships available — fully funded for top candidates.</li>
+        <li>President’s Scholarship for academic excellence.</li>
+        <li>Need-based financial aid available for deserving students.</li>
+        <li>On-campus hostel at concessional rates.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Quota visual -->
+  <h3 class="block-title">Country-wise seat distribution</h3>
+  <div class="quota-grid" id="quotaGrid">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- ============== FACULTY ============== -->
+<section id="faculty" class="page-section" data-testid="section-faculty">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">05 · Faculty</span>
+      <h2 class="section-title">Scholars from across the region.</h2>
+    </div>
+    <div class="prog-search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="facSearch" placeholder="Search faculty…" data-testid="fac-search-input" />
+    </div>
+  </div>
+  <div class="faculty-grid" id="facultyGrid">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- ============== RESEARCH ============== -->
+<section id="research" class="page-section" data-testid="section-research">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">06 · Research</span>
+      <h2 class="section-title">Research that matters to a billion people.</h2>
+    </div>
+  </div>
+
+  <div class="research-banner">
+    <div class="rb-left">
+      <span class="rb-eyebrow">Featured</span>
+      <h3>South Asian Centre for Policy Studies</h3>
+      <p>A cross-faculty research hub focused on regional cooperation, climate policy, trade, security and development challenges unique to South Asia.</p>
+      <button class="btn-secondary" onclick="showToast('Centre page coming soon', 'info')">Learn more →</button>
+    </div>
+    <div class="rb-right">
+      <div class="rb-stat"><span>240+</span><span>Active Projects</span></div>
+      <div class="rb-stat"><span>1,800+</span><span>Publications</span></div>
+      <div class="rb-stat"><span>32</span><span>Research Labs</span></div>
+      <div class="rb-stat"><span>₹85Cr</span><span>Annual Funding</span></div>
+    </div>
+  </div>
+
+  <h3 class="block-title">Research Centres &amp; Clusters</h3>
+  <div class="centres-grid" id="centresGrid">
+    <!-- populated by JS -->
+  </div>
+
+  <h3 class="block-title">Recent Publications</h3>
+  <div class="pubs-list" id="pubsList">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- ============== CAMPUS ============== -->
+<section id="campus" class="page-section" data-testid="section-campus">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">07 · Campus Life</span>
+      <h2 class="section-title">A campus built for South Asia.</h2>
+    </div>
+  </div>
+
+  <div class="campus-grid">
+    <div class="cmp-card cmp-large">
+      <div class="cmp-img cmp-img-1"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Library</span>
+        <h3>SAU Central Library</h3>
+        <p>85,000+ volumes, 200+ journals, modern digital archives and 24×7 reading rooms for postgraduate scholars.</p>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-img cmp-img-2"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Hostels</span>
+        <h3>International Hostels</h3>
+        <p>Separate residential blocks for women &amp; men. Single &amp; shared rooms with regional cuisine messes.</p>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-img cmp-img-3"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Sports</span>
+        <h3>Sports &amp; Recreation</h3>
+        <p>Cricket, football, basketball &amp; indoor sports facilities. Annual SAU Inter-Country Sports Meet.</p>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-img cmp-img-4"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Wellness</span>
+        <h3>Health Centre &amp; Wellness</h3>
+        <p>On-campus health centre, counselling support, tie-ups with leading South Delhi hospitals.</p>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-img cmp-img-5"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Clubs</span>
+        <h3>Student Clubs &amp; Societies</h3>
+        <p>Debating, photography, music, theatre, coding, entrepreneurship and country-cultural societies.</p>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-img cmp-img-6"></div>
+      <div class="cmp-info">
+        <span class="cmp-tag">Dining</span>
+        <h3>Dining &amp; Cafés</h3>
+        <p>Multi-cuisine mess representing every SAARC country plus quick-bite cafés across the academic blocks.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Diversity strip -->
+  <h3 class="block-title">A truly South Asian community</h3>
+  <div class="diversity-strip" id="diversityStrip">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- ============== NEWS / EVENTS ============== -->
+<section id="news" class="page-section" data-testid="section-news">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">08 · News &amp; Events</span>
+      <h2 class="section-title">What's happening at SAU.</h2>
+    </div>
+    <div class="news-tabs">
+      <button class="ntab active" data-ntab="news" data-testid="ntab-news">News</button>
+      <button class="ntab" data-ntab="events" data-testid="ntab-events">Events</button>
+      <button class="ntab" data-ntab="notices" data-testid="ntab-notices">Notices</button>
+    </div>
+  </div>
+
+  <div class="news-panel active" id="npanel-news">
+    <div class="news-grid" id="newsGrid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+
+  <div class="news-panel" id="npanel-events">
+    <div class="events-list" id="eventsList">
+      <!-- populated by JS -->
+    </div>
+  </div>
+
+  <div class="news-panel" id="npanel-notices">
+    <div class="notices-list" id="noticesList">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section id="contact" class="page-section" data-testid="section-contact">
+  <div class="section-header">
+    <div>
+      <span class="section-eyebrow">09 · Contact</span>
+      <h2 class="section-title">Get in touch with us.</h2>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>📍 Address</h3>
+      <p>South Asian University<br/>
+      Rajpur Road, Maidan Garhi<br/>
+      New Delhi — 110068, India</p>
+    </div>
+    <div class="contact-card">
+      <h3>📞 Phone</h3>
+      <p>+91-11-2419-5000<br/>
+      Admissions: +91-11-2419-5050</p>
+    </div>
+    <div class="contact-card">
+      <h3>✉ Email</h3>
+      <p>info@sau.int<br/>
+      admissions@sau.int</p>
+    </div>
+    <div class="contact-card">
+      <h3>🕐 Office hours</h3>
+      <p>Monday – Friday<br/>
+      9:30 AM – 5:30 PM IST</p>
+    </div>
+  </div>
+
+  <form class="contact-form" id="contactForm" data-testid="contact-form">
+    <h3>Drop us a message</h3>
+    <div class="cf-row">
+      <div class="cf-field">
+        <label>Your Name</label>
+        <input type="text" id="cfName" required data-testid="cf-name" placeholder="e.g. Anaya Khan" />
+      </div>
+      <div class="cf-field">
+        <label>Email Address</label>
+        <input type="email" id="cfEmail" required data-testid="cf-email" placeholder="you@example.com" />
+      </div>
+    </div>
+    <div class="cf-row">
+      <div class="cf-field">
+        <label>Country</label>
+        <select id="cfCountry" data-testid="cf-country">
+          <option>Afghanistan</option><option>Bangladesh</option><option>Bhutan</option>
+          <option selected>India</option><option>Maldives</option><option>Nepal</option>
+          <option>Pakistan</option><option>Sri Lanka</option><option>Other</option>
+        </select>
+      </div>
+      <div class="cf-field">
+        <label>Subject</label>
+        <select id="cfSubject" data-testid="cf-subject">
+          <option>Admissions Query</option>
+          <option>Program Information</option>
+          <option>Scholarship</option>
+          <option>Research Collaboration</option>
+          <option>Media / Press</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="cf-field">
+      <label>Message</label>
+      <textarea id="cfMessage" rows="5" required data-testid="cf-message" placeholder="Tell us how we can help…"></textarea>
+    </div>
+    <button type="submit" class="btn-primary cf-submit" data-testid="cf-submit-btn">
+      Send Message
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+    </button>
+  </form>
+</section>
+
+</main>
+
+<!-- =================== FOOTER =================== -->
+<footer id="main-footer" data-testid="main-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <svg viewBox="0 0 60 60" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="30" cy="30" r="26" />
+          <path d="M30 6 L30 54 M6 30 L54 30" opacity="0.35"/>
+        </svg>
+        <div>
+          <span class="footer-college">South Asian University</span>
+          <span class="footer-course">An International University by SAARC nations</span>
+          <span class="footer-course">📍 Maidan Garhi, New Delhi — 110068</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <span class="footer-col-title">University</span>
+        <a href="#" onclick="event.preventDefault(); scrollToSection('about')">About SAU</a>
+        <a href="#" onclick="event.preventDefault(); scrollToSection('schools')">Faculties</a>
+        <a href="#" onclick="event.preventDefault(); scrollToSection('faculty')">Faculty</a>
+        <a href="#" onclick="event.preventDefault(); scrollToSection('research')">Research</a>
+      </div>
+
+      <div class="footer-links-col">
+        <span class="footer-col-title">Admissions</span>
+        <a href="#" onclick="event.preventDefault(); scrollToSection('admissions')">Apply 2025–26</a>
+        <a href="#">SAU-ET</a>
+        <a href="#">Scholarships</a>
+        <a href="#">Fee Structure</a>
+      </div>
+
+      <div class="footer-links-col">
+        <span class="footer-col-title">Resources</span>
+        <a href="#">Library</a>
+        <a href="#">Moodle</a>
+        <a href="#">Webmail</a>
+        <a href="#">RTI</a>
+      </div>
+
+      <div class="footer-links-col">
+        <span class="footer-col-title">Connect</span>
+        <a href="#">Twitter / X</a>
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 South Asian University · Inter-Governmental Organisation</span>
+      <span>Crafted with care · Designed for South Asia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- =================== TOAST CONTAINER =================== -->
+<div id="toastContainer" data-testid="toast-container"></div>
+
+<!-- =================== MODAL =================== -->
+<div id="modalOverlay" class="modal-overlay" data-testid="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">🎓</div>
+    <h3 id="modalTitle">Welcome!</h3>
+    <p id="modalBody">Modal content here.</p>
+    <div class="modal-actions">
+      <button class="btn-modal-cancel" id="modalCancel" data-testid="modal-cancel">Close</button>
+      <button class="btn-modal-confirm" id="modalConfirm" data-testid="modal-confirm">Got it</button>
+    </div>
+  </div>
+</div>
+
+<!-- =================== COMMAND PALETTE =================== -->
+<div id="cmdPalette" class="cmd-palette" data-testid="cmd-palette">
+  <div class="cmd-box">
+    <div class="cmd-input-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="cmdInput" placeholder="Jump to section, search…" data-testid="cmd-input" />
+      <kbd>ESC</kbd>
+    </div>
+    <div class="cmd-results" id="cmdResults"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
